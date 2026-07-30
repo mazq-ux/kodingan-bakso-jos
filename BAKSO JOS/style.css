@@ -1,0 +1,9 @@
+nav{
+    display: flex;
+    background-color: #8B1E1E;
+    align-content: center;
+}
+
+nav :hover{
+    display : flex;
+}
